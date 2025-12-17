@@ -1,2 +1,4 @@
 # TODO-Management-System
-Advanced Todo Management System built using HTML, CSS, and Vanilla JavaScript featuring CRUD operations, task filtering, speech-to-text input, and persistent storage with localStorage.
+An interactive and modern Todo Management System developed with HTML, CSS, and JavaScript.
+The application supports task creation, editing, deletion, completion tracking, and filtering (All / Active / Completed).
+It integrates speech-to-text input using the Web Speech API, offers a responsive UI, and ensures data persistence using localStorage.
